@@ -10,7 +10,7 @@ setup(
     name="terminal-video-player",
     version="1.0.0",
     author="SyedAbdul-Rehman",
-    author_email="abdulrehman1255211@gmail.com",
+    author_email="nawazabdulrehman7@gmail.com",
     description="A Python-based terminal video player that converts videos into ASCII art",
     long_description=long_description,
     long_description_content_type="text/markdown",
